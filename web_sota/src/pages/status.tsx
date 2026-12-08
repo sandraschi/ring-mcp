@@ -189,7 +189,7 @@ export function Status() {
           {isLoading && (
             <div className="flex items-center gap-2 text-slate-300">
               <Loader2 className="h-4 w-4 animate-spin" />
-              Loading devicesâ€¦
+              Loading devices…
             </div>
           )}
           {!isLoading && devices.length > 0 && (

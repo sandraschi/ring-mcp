@@ -91,7 +91,7 @@ export function Tools() {
           Tool Inventory
         </h2>
         <div className="flex items-center gap-2 text-slate-300">
-          <Loader2 className="h-4 w-4 animate-spin" /> Loading Ring MCP dataâ€¦
+          <Loader2 className="h-4 w-4 animate-spin" /> Loading Ring MCP data…
         </div>
       </div>
     );
@@ -107,7 +107,7 @@ export function Tools() {
           <p className="text-slate-300" data-testid="tools-summary">
             {error
               ? "MCP server unreachable"
-              : `${devices.length} devices Â· ${status?.online ?? 0} online`}
+              : `${devices.length} devices · ${status?.online ?? 0} online`}
           </p>
         </div>
       </div>
@@ -190,7 +190,7 @@ export function Tools() {
                     className={`text-xs font-mono ${d.online ? "text-green-400" : "text-slate-300"}`}
                   >
                     {d.online ? "online" : "offline"}
-                    {d.battery_life != null ? ` Â· ${d.battery_life}%` : ""}
+                    {d.battery_life != null ? ` · ${d.battery_life}%` : ""}
                   </span>
                 </div>
               ))}

@@ -323,7 +323,7 @@ export function Chat() {
             Model
           </label>
           {llmStatus === "probing" ? (
-            <span className="text-sm text-slate-300">Loading modelsâ€¦</span>
+            <span className="text-sm text-slate-300">Loading models…</span>
           ) : llmModels.length > 0 ? (
             <select
               id="llm-model"
@@ -393,7 +393,7 @@ export function Chat() {
             {streaming ? (
               <div className="flex items-center gap-2 pl-11 text-sm text-slate-300">
                 <Loader2 className="h-4 w-4 animate-spin" />
-                Thinkingâ€¦
+                Thinking…
               </div>
             ) : null}
             <div ref={bottomRef} />

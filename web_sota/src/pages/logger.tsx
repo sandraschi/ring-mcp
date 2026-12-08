@@ -82,7 +82,7 @@ export function Logger() {
               <pre className="font-mono text-xs leading-relaxed text-slate-300 whitespace-pre-wrap break-all">
                 {entries.length === 0
                   ? logsQuery.isLoading
-                    ? "Loadingâ€¦"
+                    ? "Loading…"
                     : "No log lines yet. Use the app or Settings to generate traffic."
                   : entries
                       .map((e) => `${e.ts} [${e.level}] ${e.message}`)

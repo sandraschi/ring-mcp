@@ -52,7 +52,7 @@ function LLMSettings() {
           data-testid="llm-provider-card-local"
         >
           Provider and model selection
-          {baseUrl ? ` Â· ${baseUrl}` : ""}
+          {baseUrl ? ` · ${baseUrl}` : ""}
         </CardDescription>
       </CardHeader>
       <CardContent className="space-y-4">
@@ -65,9 +65,9 @@ function LLMSettings() {
           />
           <span className="text-slate-300">
             {status === "ready"
-              ? `Ready${model ? ` Â· ${model}` : ""}`
+              ? `Ready${model ? ` · ${model}` : ""}`
               : status === "probing"
-                ? "Probing local providersâ€¦"
+                ? "Probing local providers…"
                 : (message ?? "No local LLM detected")}
           </span>
           <Button
@@ -342,7 +342,7 @@ export function Settings() {
                 <Input
                   type={showPassword ? "text" : "password"}
                   className="bg-slate-900 border-slate-800 pr-10 text-slate-100 placeholder:text-slate-400"
-                  placeholder="â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢"
+                  placeholder="••••••••"
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
                   autoComplete="current-password"
@@ -395,7 +395,7 @@ export function Settings() {
                 onClick={configureAuth}
                 disabled={authLoading}
               >
-                {authLoading ? "Savingâ€¦" : "Save Ring credentials"}
+                {authLoading ? "Saving…" : "Save Ring credentials"}
               </Button>
               {authMessage && (
                 <span
@@ -448,7 +448,7 @@ export function Settings() {
                 onClick={testConnection}
                 disabled={testLoading}
               >
-                {testLoading ? "Testingâ€¦" : "Test connection"}
+                {testLoading ? "Testing…" : "Test connection"}
               </Button>
               {testMessage && (
                 <span
