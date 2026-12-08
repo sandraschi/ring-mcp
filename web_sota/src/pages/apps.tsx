@@ -114,7 +114,7 @@ export function Apps() {
             App Hub
           </h2>
           <p className="text-slate-300" data-testid="apps-summary">
-            {scanning ? "Scanningâ€¦" : `${onlineCount}/${peers.length} online`}
+            {scanning ? "Scanning…" : `${onlineCount}/${peers.length} online`}
           </p>
           <p
             className="font-mono text-xs text-slate-300"
@@ -168,7 +168,7 @@ export function Apps() {
                     </span>
                   ) : (
                     <span className="text-slate-300">
-                      localhost:{app.port} â€” offline
+                      localhost:{app.port} - offline
                     </span>
                   )}
                 </div>

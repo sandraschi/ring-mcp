@@ -76,8 +76,8 @@ export function Help() {
             <p>
               MCP stdio server: <code className="text-slate-200">ring-mcp</code>{" "}
               (Claude Desktop). HTTP API for this UI:{" "}
-              <code className="text-slate-200">ring-mcp-http</code> â€” FastAPI
-              + uvicorn, fleet default port {API_PORT}.
+              <code className="text-slate-200">ring-mcp-http</code> - FastAPI +
+              uvicorn, fleet default port {API_PORT}.
             </p>
             <div
               className="rounded border border-slate-800 bg-slate-900 p-3 font-mono text-xs text-slate-300"

@@ -47,7 +47,7 @@ export function Dashboard() {
   const healthMessage = (h: HealthResponse | undefined) => {
     const m = h?.message?.trim();
     if (!m) return "No message from /api/v1/health.";
-    return m.length > 160 ? `${m.slice(0, 157)}â€¦` : m;
+    return m.length > 160 ? `${m.slice(0, 157)}…` : m;
   };
 
   return (
@@ -70,7 +70,7 @@ export function Dashboard() {
             data-testid="onboarding-cue"
             className="block w-full rounded-lg bg-red-600 px-4 py-3 text-center text-base font-semibold text-white hover:bg-red-500"
           >
-            Complete onboarding â€” connect Ring
+            Complete onboarding - connect Ring
           </Link>
           <div
             data-testid="mock-data-banner"
@@ -124,8 +124,8 @@ export function Dashboard() {
                 </CardHeader>
                 <CardContent>
                   <p className="text-sm text-slate-300">
-                    {d.type} Â· {d.online ? "Online" : "Offline"}
-                    {d.battery !== null ? ` Â· ${d.battery}%` : ""}
+                    {d.type} · {d.online ? "Online" : "Offline"}
+                    {d.battery !== null ? ` · ${d.battery}%` : ""}
                   </p>
                   <p className="mt-1 text-sm text-slate-300">{d.note}</p>
                 </CardContent>
@@ -152,7 +152,7 @@ export function Dashboard() {
           <CardContent>
             <div className="text-2xl font-bold text-white">
               {isLoading
-                ? "â€¦"
+                ? "…"
                 : isError
                   ? "Unreachable"
                   : backendOk
@@ -184,9 +184,9 @@ export function Dashboard() {
           <CardContent>
             <div className="text-2xl font-bold text-white">
               {isLoading
-                ? "â€¦"
+                ? "…"
                 : isError
-                  ? "â€”"
+                  ? "-"
                   : ringSignedIn
                     ? "Signed in"
                     : "Not signed in"}
@@ -210,10 +210,10 @@ export function Dashboard() {
           </CardHeader>
           <CardContent>
             <div className="text-2xl font-bold text-white">
-              {isLoading ? "â€¦" : isError ? "â€”" : `${healthMs ?? "â€”"} ms`}
+              {isLoading ? "…" : isError ? "-" : `${healthMs ?? "-"} ms`}
             </div>
             <p className="text-sm text-slate-300">
-              Browser â†’ GET /api/v1/health (not Ring cloud latency)
+              Browser → GET /api/v1/health (not Ring cloud latency)
             </p>
           </CardContent>
         </Card>
@@ -230,7 +230,7 @@ export function Dashboard() {
           </CardHeader>
           <CardContent>
             <div className="text-lg font-bold text-white font-mono leading-tight">
-              {isLoading ? "â€¦" : isError ? "â€”" : (hs?.last_check ?? "â€”")}
+              {isLoading ? "…" : isError ? "-" : (hs?.last_check ?? "-")}
             </div>
             <p className="text-sm text-slate-300">
               <span className="font-mono">last_check</span> from health JSON
@@ -257,7 +257,7 @@ export function Dashboard() {
                   Could not load logs. Check API at {api.getBaseUrl()}.
                 </p>
               ) : logsQuery.isLoading ? (
-                <p className="text-slate-300">Loadingâ€¦</p>
+                <p className="text-slate-300">Loading…</p>
               ) : overviewLogs.length === 0 ? (
                 <p className="text-slate-300">
                   No log lines yet. Traffic from this API appears here (same
@@ -289,7 +289,7 @@ export function Dashboard() {
                     API message
                   </p>
                   <p className="text-sm text-slate-300 break-words">
-                    {isLoading ? "Loadingâ€¦" : healthMessage(health)}
+                    {isLoading ? "Loading…" : healthMessage(health)}
                   </p>
                 </div>
               </div>
